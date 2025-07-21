@@ -4,13 +4,13 @@ Understanding and modeling pedestrian flow patterns within cities is essential f
 ## Run the codes
 Make sure the following Python packages are installed:
 
-pandas
+- Item 1 pandas
 
-numpy
+- Item 1 numpy
 
-torch
+- Item 1 torch
 
-pickle
+- Item 1 pickle
 
 networkx
 
