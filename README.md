@@ -42,15 +42,15 @@ If you wish to start from raw data, you can use the script `data_processing.py` 
 #### Main model
 The main model is implemented in `Laplacian_NN_MPS.py`, which:
 
-Includes feature engineering and graph topology calculations
+-Includes feature engineering and graph topology calculations
 
-Constructs and saves the model as a pickle file
+-Constructs and saves the model as a pickle file
 
-Trains the model using 5-fold cross-validation
+-Trains the model using 5-fold cross-validation
 
-80% of data for training
+-80% of data for training
 
-20% for testing
+-20% for testing
 
 You can load and evaluate the trained models using `TL-GNet_model_loader.ipynb`, which includes different hyperparameter configurations (e.g., epochs, λ values). You can modify these parameters based on your dataset.
 
