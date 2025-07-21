@@ -4,17 +4,7 @@ Understanding and modeling pedestrian flow patterns within cities is essential f
 ## Run the codes
 Make sure the following Python packages are installed:
 
-- pandas
-
-- numpy
-
-- torch
-
-- pickle
-
-- networkx
-
-- matplotlib
+Available in `requirement.text` file.
 
 ### Run destination choice set generation
 To run the `Destination_ChoiceSet_Generation.ipynb`, the following are required:
@@ -38,7 +28,7 @@ The code includes three approaches for choice set generation:
 #### Data processing
 All data for the four cities mentioned in the abstract are pre-processed and available in the "Processed Data" folder.
 
-If you wish to start from raw data, you can use the script `data_processing.py` for preprocessing.
+If you wish to start from raw data, you can use the script `data_processing.py` for preprocessing. But, it is important that other variables including population, number of stations, number of links per node, intersection count, and land use proportions (commercial, educational, industrial, transport, and water), POIs, any other feature you wish to include should be added to the data frames, before hand.
 #### Main model
 The main model is implemented in `Laplacian_NN_MPS.py`, which:
 
