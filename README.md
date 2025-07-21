@@ -1,5 +1,64 @@
 # Codes For: Graph-structured gravity models enhance transferable pedestrian flow prediction
 ## Abstract:
 Understanding and modeling pedestrian flow patterns within cities is essential for promoting public health, social equity, and environmental sustainability. However, pedestrian mobility data are often sparse, imbalanced, or unreliable, particularly in low-resource contexts, forcing planners to transfer models developed in one city to others, often with poor outcomes. This challenge calls for models that are generalizable and robust to pedestrian mobility data limitations. In this study, we introduce a hybrid graph-based method for constructing behaviorally meaningful destination choice sets, coupled with a Transferable Graph Laplacian Gravity Network (TL-GNet), a learning-enhanced gravity model that integrates graph topology and spatial regularization to estimate pedestrian flows. Evaluated using household travel survey data from four cities—Melbourne and Brisbane (Australia), and Seattle and Chicago (USA)—our model consistently outperforms traditional and deep gravity models, particularly in predicting low-volume pedestrian flows. TL-GNet demonstrates strong spatial transferability, achieving significantly higher predictive accuracy across cities without retraining. The results highlight the potential of graph-informed models to support pedestrian planning in data-scarce urban environments and advance transferable approaches to modeling active and sustainable transport.
-## Run the Choice Set Generation
-Make sure th
+## Run the codes
+Make sure the following Python packages are installed:
+
+pandas
+
+numpy
+
+torch
+
+pickle
+
+networkx
+
+matplotlib
+
+### Run destination choice set generation
+To run the destination choice set generation code, the following are required:
+
+A shapefile of the study area
+
+The flow data, which in this case is the Household Travel Survey
+
+Both are provided in the file: "Choice Set Generation Data."
+
+⚠️ Note: The aggregation level of the shapefile and the flow data must be the same, and they must share a common Code ID.
+
+The code includes three approaches for choice set generation:
+
+Graph-based approach
+
+Network distance-based approach
+
+Hybrid approach
+### Run TL-GNet
+#### Data processing
+All data for the four cities mentioned in the abstract are pre-processed and available in the "Processed Data" folder.
+
+If you wish to start from raw data, you can use the script data_processing.py for preprocessing.
+#### Main model
+The main model is implemented in Laplacian_NN_MPS.py, which:
+
+Includes feature engineering and graph topology calculations
+
+Constructs and saves the model as a pickle file
+
+Trains the model using 5-fold cross-validation
+
+80% of data for training
+
+20% for testing
+
+You can load and evaluate the trained models using TL-GNet_model_loader.ipynb, which includes different hyperparameter configurations (e.g., epochs, λ values). You can modify these parameters based on your dataset.
+
+All the following files should be in the same directory when running the code:
+data_processing.py
+
+Laplacian_NN_MPS.py
+
+TL-GNet_model_loader.ipynb
+
+Required data files
