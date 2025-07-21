@@ -4,24 +4,24 @@ Understanding and modeling pedestrian flow patterns within cities is essential f
 ## Run the codes
 Make sure the following Python packages are installed:
 
-- Item 1 pandas
+- pandas
 
-- Item 1 numpy
+- numpy
 
-- Item 1 torch
+- torch
 
-- Item 1 pickle
+- pickle
 
-networkx
+- networkx
 
-matplotlib
+- matplotlib
 
 ### Run destination choice set generation
-To run the destination choice set generation code, the following are required:
+To run the `Destination_ChoiceSet_Generation.ipynb`, the following are required:
 
-A shapefile of the study area
+1. A shapefile of the study area
 
-The flow data, which in this case is the Household Travel Survey
+2. The flow data, which in this case is the Household Travel Survey
 
 Both are provided in the file: "Choice Set Generation Data."
 
@@ -29,18 +29,18 @@ Note: The aggregation level of the shapefile and the flow data must be the same,
 
 The code includes three approaches for choice set generation:
 
-Graph-based approach
+1. Graph-based approach
 
-Network distance-based approach
+2. Network distance-based approach
 
-Hybrid approach
+3. Hybrid approach
 ### Run TL-GNet
 #### Data processing
 All data for the four cities mentioned in the abstract are pre-processed and available in the "Processed Data" folder.
 
-If you wish to start from raw data, you can use the script data_processing.py for preprocessing.
+If you wish to start from raw data, you can use the script `data_processing.py` for preprocessing.
 #### Main model
-The main model is implemented in Laplacian_NN_MPS.py, which:
+The main model is implemented in `Laplacian_NN_MPS.py`, which:
 
 Includes feature engineering and graph topology calculations
 
@@ -52,14 +52,14 @@ Trains the model using 5-fold cross-validation
 
 20% for testing
 
-You can load and evaluate the trained models using TL-GNet_model_loader.ipynb, which includes different hyperparameter configurations (e.g., epochs, λ values). You can modify these parameters based on your dataset.
+You can load and evaluate the trained models using `TL-GNet_model_loader.ipynb`, which includes different hyperparameter configurations (e.g., epochs, λ values). You can modify these parameters based on your dataset.
 
 All the following files should be in the same directory when running the code:
 
-data_processing.py
+`data_processing.py`
 
-Laplacian_NN_MPS.py
+`Laplacian_NN_MPS.py`
 
-TL-GNet_model_loader.ipynb
+`TL-GNet_model_loader.ipynb`
 
 Required data files
