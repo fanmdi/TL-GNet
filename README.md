@@ -67,7 +67,10 @@ Required data files
 ### Data availability
 #### Household Travel Survey Data
 Melbourne, Australia: https://discover.data.vic.gov.au/dataset/victorian-integrated-survey-of-travel-and-activity-vista
+
 Brisbane, Australia: https://www.data.qld.gov.au/dataset/queensland-household-travel-survey-series/resource/f10735f3-3d76-47b7-ab17-1b95c4ecbc16
+
 Seattle, USA: https://nhts.ornl.gov/
+
 Chicago, USA: https://cmap.illinois.gov/news-updates/my-daily-travel-survey-underway-this-fall/
 
