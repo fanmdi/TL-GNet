@@ -25,7 +25,7 @@ The flow data, which in this case is the Household Travel Survey
 
 Both are provided in the file: "Choice Set Generation Data."
 
-⚠️ Note: The aggregation level of the shapefile and the flow data must be the same, and they must share a common Code ID.
+Note: The aggregation level of the shapefile and the flow data must be the same, and they must share a common Code ID.
 
 The code includes three approaches for choice set generation:
 
@@ -55,6 +55,7 @@ Trains the model using 5-fold cross-validation
 You can load and evaluate the trained models using TL-GNet_model_loader.ipynb, which includes different hyperparameter configurations (e.g., epochs, λ values). You can modify these parameters based on your dataset.
 
 All the following files should be in the same directory when running the code:
+
 data_processing.py
 
 Laplacian_NN_MPS.py
