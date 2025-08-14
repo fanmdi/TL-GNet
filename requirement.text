@@ -7,3 +7,6 @@ scipy==1.13.1
 networkx==3.2.1
 pandas==1.5.3
 python==3.9.6
+
+Minimum recommended GPU: 4 GB VRAM
+Preferred for headroom and multi-tasking: 8 GB VRAM or more
