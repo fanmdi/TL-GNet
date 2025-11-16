@@ -42,15 +42,17 @@ The main model is implemented in `Laplacian_NN_MPS.py`, which:
 
 - 20% for testing
 
-You can load and evaluate the trained models using `TL-GNet_model_loader.ipynb`, which includes different hyperparameter configurations (e.g., epochs, λ values). You can modify these parameters based on your dataset.
+You can load and evaluate the trained models using `Laplacian_run_model.ipynb`, which includes different hyperparameter configurations (e.g., epochs, λ values). You can modify these parameters based on your dataset. The `Transferability-TLGNet.ipynb` is used to load trained models and evaluate their transferability across different cities.
 
 All the following files should be in the same directory when running the code:
 
 `data_processing.py`
 
-`Laplacian_NN_MPS.py`
+`Laplacian_NN_MPS_Sparsemax.py`
 
-`TL-GNet_model_loader.ipynb`
+`Laplacian_run_model.ipynb`
+
+`Transferability-TLGNet.ipynb`
 
 Required data files
 
