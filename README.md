@@ -66,3 +66,7 @@ Seattle, USA: https://nhts.ornl.gov/
 
 Chicago, USA: https://cmap.illinois.gov/news-updates/my-daily-travel-survey-underway-this-fall/
 
+## Model Card
+See [modelcard.md](modelcard.md) for full model documentation.
+
+
