@@ -9,7 +9,7 @@ tags:
 - pedestrian-flow
 - urban-mobility
 - transfer-learning
-license: mit
+license: NAN
 ---
 
 # Model Card for TL-GNet
@@ -30,8 +30,8 @@ TL-GNet integrates traditional gravity models with neural networks and graph Lap
 - **Funded by [optional]:** Not specified
 - **Shared by [optional]:** Fanmdi (GitHub)
 - **Model type:** Graph Neural Network with Laplacian regularization and gravity formulation
-- **Language(s) (NLP):** Not applicable
-- **License:** MIT
+- **Language(s) (NLP):** Python
+- **License:** Not applicable
 - **Finetuned from model [optional]:** Not applicable
 
 ### Model Sources
@@ -59,7 +59,6 @@ TL-GNet integrates traditional gravity models with neural networks and graph Lap
 ### Out-of-Scope Use
 
 - Real-time pedestrian tracking
-- Individual-level trajectory prediction
 - Safety-critical or enforcement applications
 - Applications requiring personal or identifiable mobility data
 
@@ -67,9 +66,9 @@ TL-GNet integrates traditional gravity models with neural networks and graph Lap
 
 ## Bias, Risks, and Limitations
 
-- The model relies on aggregated spatial and land-use features and does not capture individual behavioral heterogeneity.
+- The model relies on aggregated spatial data and does not capture individual behavioral heterogeneity.
 - Performance depends on the quality of the spatial network and zone system used.
-- The model has been validated on a limited number of cities and may require careful interpretation when applied to very different urban contexts.
+
 
 ### Recommendations
 
