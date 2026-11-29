@@ -69,7 +69,5 @@ Chicago, USA: https://cmap.illinois.gov/news-updates/my-daily-travel-survey-unde
 ## Model Card
 See [modelcard.md](modelcard.md) for full model documentation.
 
-## License
-This project is [License](LICENSE) under the MIT License.
 
 
