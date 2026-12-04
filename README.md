@@ -30,7 +30,7 @@ All data for the four cities mentioned in the abstract are pre-processed and ava
 
 If you wish to start from raw data, you can use the script `data_processing.py` for preprocessing. However, it is important to ensure that other variables such as population, number of stations, number of links per node, intersection count, land use proportions (commercial, educational, industrial, transport, and water), POIs, and any additional features you wish to include—are added to the data frames beforehand.
 #### Main model
-The main model is implemented in `Laplacian_NN_MPS.py`, which:
+The main model is implemented in `Laplacian_NN_MPS_Sparsemax.py`, which:
 
 - Includes feature engineering and graph topology calculations
 
